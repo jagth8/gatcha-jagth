@@ -1,0 +1,14 @@
+{
+    "name": "StatuaNagrod.Runtime",
+    "rootNamespace": "StatuaNagrod",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

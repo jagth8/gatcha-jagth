@@ -1,0 +1,22 @@
+# Repozytorium zawiera TYLKO dodatek Statua Nagród (Assets/StatuaNagrod) oraz README, LICENSE i ten plik.
+# Reszta projektu gry zostaje poza repozytorium. Pliki .meta dodatku MUSZĄ być w repo (trzymają GUID-y).
+
+# 1. Zignoruj wszystko w korzeniu projektu...
+/*
+# 2. ...poza plikami repozytorium i folderem Assets
+!/.gitignore
+!/README.md
+!/LICENSE
+!/README.ja.md
+!/CLAUDE.md
+!/docs/
+!/Assets/
+
+# 3. W folderze Assets zignoruj wszystko poza dodatkiem i jego plikiem .meta
+/Assets/*
+!/Assets/StatuaNagrod/
+!/Assets/StatuaNagrod.meta
+
+# Śmieci systemowe
+.DS_Store
+Thumbs.db
